@@ -1,5 +1,7 @@
 # BDInfoCLI-ng-fork
 
+WARNING: Most likely doesn't work, but should be in a better recoverable state.
+
 Updated fork of BDInfoCLI-ng that can be compiled on Windows 11, also has some other updates.
 
 Forked from [rokibhasansagar/BDInfoCLI-ng](https://github.com/rokibhasansagar/BDInfoCLI-ng)
